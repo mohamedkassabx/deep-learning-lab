@@ -14,6 +14,11 @@ A binary classification project that predicts whether a bank customer will churn
 
 The project covers data preprocessing, feature encoding, feature scaling, PyTorch DataLoaders, Neural Network architecture, model training, validation, early stopping, and model evaluation.
 
+#### Hotel Booking Cancellation Prediction
+
+A binary classification project that predicts whether a hotel reservation will be canceled using a Neural Network built with PyTorch.
+
+The project covers data preprocessing, handling numerical and categorical features, building preprocessing pipelines, Neural Network architecture, model training, validation, early stopping, learning rate scheduling, threshold selection, and model evaluation.
 
 ## Purpose
 
